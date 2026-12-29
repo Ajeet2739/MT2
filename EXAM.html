@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Menu</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body { background: #fff; font-family: Poppins, Arial, sans-serif; margin: 0; padding: 30px 15px; }
+    h1 { text-align: center; font-size: 28px; color: #222; }
+    .intro { text-align: center; max-width: 600px; margin: 0 auto 40px; font-size: 14px; }
+    .menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; max-width: 940px; margin: auto; }
+    .card { border: 1px solid #eee; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+    .card img { width: 100%; height: 200px; object-fit: cover; }
+    .info { padding: 15px; }
+    .row { display: flex; justify-content: space-between; }
+    h3 { font-size: 16px; margin: 0; color: #222; }
+    .price { font-weight: 600; color: #e67e00; }
+    .served { font-size: 12px; }
+    .desc { font-size: 11px; color: #777; min-height: 50px; }
+    .bottom { display: flex; justify-content: space-between; align-items: center; }
+    .stars { color: #f89c2e; }
+    button { background: #f89c2e; color: #fff; border: 0; border-radius: 20px; padding: 9px 18px; font-family: inherit; }
+  </style>
+</head>
+<body>
+  <h1>Explore Some Of Our Favorite Dishes</h1>
+  <p class="intro">At Bites, our menu is more than a list. Try our dishes, each made with passion and care.</p>
+
+  <div class="menu">
+    <div class="card">
+      <img src="lamb.jpg" alt="Lamb Chop">
+      <div class="info">
+        <div class="row"><h3>Lamb Chop</h3><span class="price">$19.99</span></div>
+        <p class="served">Served with fries and salad</p>
+        <p class="desc">Indulge in the succulent elegance of our lamb chop, meticulously seared to perfection, locking in juices and tenderness. Each bite is a harmony of rich flavor and satisfying texture, promising a memorable dining experience.</p>
+        <div class="bottom"><span class="stars">★★★★★</span><button>Add to cart</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="salad.jpg" alt="Caesar Salad">
+      <div class="info">
+        <div class="row"><h3>Caesar Salad</h3><span class="price">$14.99</span></div>
+        <p class="served">Served with toast</p>
+        <p class="desc">Experience the classic Caesar salad reimagined, where crisp romaine lettuce meets our signature creamy dressing, Parmesan shavings, and house-made croutons. With every forkful, enjoy the harmonious blend of freshness and savory notes.</p>
+        
+        <div class="bottom"><span class="stars">★★★★★</span><button>Add to cart</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pizza.jpg" alt="Pizza">
+      <div class="info">
+        <div class="row"><h3>Pizza Quattro Stagioni</h3><span class="price">$18.99</span></div>
+        <p class="served">Served with drink</p>
+        <p class="desc">Embark on a culinary journey through the seasons with our Pizza Quattro Stagioni. A masterpiece divided into four delectable sections, each adorned with handpicked ingredients representing spring, summer, autumn, and winter, creating a harmonious symphony of flavors.</p>
+        <div class="bottom"><span class="stars">★★★★★</span><button>Add to cart</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="burger.jpg" alt="Cheeseburger">
+      <div class="info">
+        <div class="row"><h3>Classic Cheeseburger</h3><span class="price">$15.99</span></div>
+        <p class="served">Served with fries</p>
+        <p class="desc">Savor the nostalgia of American comfort with our Classic Cheeseburger – a juicy, flame-grilled patty nestled between soft, toasted buns, adorned with melted cheddar, crisp lettuce, ripe tomatoes, and our secret special sauce. One bite transports you to a realm of timeless flavors</p>
+        <div class="bottom"><span class="stars">★★★★★</span><button>Add to cart</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="pasta.jpg" alt="Spaghetti">
+      <div class="info">
+        <div class="row"><h3>Spaghetti Carbonara</h3><span class="price">$17.99</span></div>
+        <p class="served">Served with drink</p>
+        <p class="desc">Delight in the timeless allure of our Spaghetti Carbonara, where al dente pasta dances with a velvety blend of eggs, Parmesan cheese, crispy pancetta, and cracked black pepper.
+(Button: Add to cart)</p>
+        <div class="bottom"><span class="stars">★★★★★</span><button>Add to cart</button></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="gyros.jpg" alt="Gyros Plate">
+      <div class="info">
+        <div class="row"><h3>Gyros Plate</h3><span class="price">$19.99</span></div>
+        <p class="served">Served with fries and salad</p>
+        <p class="desc">Embark on a culinary journey to the Mediterranean with our Gyros Plate, a feast of succulent, slow-roasted meat sliced thin and served with warm pita bread, crisp lettuce, ripe tomatoes, and tangy tzatziki sauce.</p>
+        <div class="bottom"><span class="stars">★★★★★</span><button>Add to cart</button></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
